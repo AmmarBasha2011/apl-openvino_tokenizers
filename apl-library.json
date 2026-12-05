@@ -1,0 +1,20 @@
+{
+  "name": "openvino_tokenizers",
+  "package": "openvino-tokenizers",
+  "version": "1.0.0",
+  "title": "مكتبة openvino_tokenizers — مكتبة openvino_tokenizers للغة APL للغة APL",
+  "description": "مكتبة openvino_tokenizers للغة APL. كلمات عربية للغة APL تلف حزمة openvino_tokenizers.",
+  "entry": "openvino_tokenizers_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "openvino-tokenizers"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "openvino_tokenizers"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-openvino_tokenizers"
+}
